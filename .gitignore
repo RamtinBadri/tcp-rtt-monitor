@@ -1,0 +1,14 @@
+# Local report
+/report.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated results
+/results.csv
+/experiment_log.json
+/experiments/output/
+/tests/output/
